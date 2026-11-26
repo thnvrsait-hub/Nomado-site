@@ -279,6 +279,12 @@ section{padding:var(--sp) 20px}
 .lb-prev{left:14px}.lb-next{right:14px}
 .lb-count{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#fff;font-size:.9rem;opacity:.85}
 .lb-nav:hover{background:var(--y)}
+/* hero text legibility over video */
+.hero::after{background:linear-gradient(180deg,rgba(10,30,20,.55) 0%,rgba(10,30,20,.72) 100%)!important}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{color:#ffffff!important;text-shadow:0 2px 16px rgba(0,0,0,.6),0 0 2px rgba(0,0,0,.5)}
+.hero h1 span{color:#f4c04a!important}
+.hero p{color:#ffffff!important;opacity:1!important;text-shadow:0 1px 10px rgba(0,0,0,.6)}
 </style>
 </head>
 <body>
